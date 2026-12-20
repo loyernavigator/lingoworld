@@ -9,8 +9,8 @@ self.addEventListener('push', (event) => {
   }
   const base = self.registration.scope
   event.waitUntil(
-    self.registration.showNotification(data.title || 'LingoWorld 🦊', {
-      body: data.body || 'A Lingo está te esperando!',
+    self.registration.showNotification(data.title || 'Lingogo 🐶', {
+      body: data.body || 'O Gogo está te esperando!',
       icon: base + 'icons/icon-192.png',
       badge: base + 'icons/icon-192.png',
       tag: data.tag || 'lingoworld-lembrete',
